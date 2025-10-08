@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b6og7vfq8qk8n"]
+
+[node name="Line" type="Node2D"]
+
+[node name="Line2D" type="Line2D" parent="."]
+points = PackedVector2Array(0, 0, 1, 0)
+width = 1.25
+texture_mode = 2
